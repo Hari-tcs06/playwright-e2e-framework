@@ -1,0 +1,19 @@
+{
+  "navigationScenarios": [
+    { "linkName": "Fields", "expectedUrlPart": "fields.html" },
+    { "linkName": "Workflows", "expectedUrlPart": "WorkFlows/index.html" },
+    { "linkName": "Specific Use Cases", "expectedUrlPart": "SpecialFields/index.html" }
+  ],
+  "textFieldScenarios": [
+    { "fullName": "Alice Smith", "email": "alice@example.com", "searchText": "Playwright testing sample" },
+    { "fullName": "Bob Tester", "email": "bob@testlab.com", "searchText": "Automation Playground" }
+  ],
+  "radioCheckboxScenarios": [
+    { "browserChoice": "Chrome", "tools": ["Selenium", "Playwright"] },
+    { "browserChoice": "Firefox", "tools": ["Playwright", "Robot Framework"] }
+  ],
+  "dropdownScenarios": [
+    { "basicOption": "Option 2", "multiSelect": ["Apple", "Cherry"], "dynamicSearch": "App" },
+    { "basicOption": "Option 3", "multiSelect": ["Banana", "Date"], "dynamicSearch": "Date" }
+  ]
+}
